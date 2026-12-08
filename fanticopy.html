@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fanticopy — Código Fantasma</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="elevado.css">
+  <link rel="stylesheet" href="premium.css">
+</head>
+<body class="producto" style="padding-top: 80px;">
+  <nav class="navbar" id="navbar" style="background: rgba(10,14,26,0.95); backdrop-filter: blur(10px);">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <img src="assets/cf_logo.png" alt="Código Fantasma Logo">
+        <span>CÓDIGO FANTASMA</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#systems">← Volver al Catálogo</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div style="margin-bottom: 2rem;">
+            <span class="system-badge multi" style="background: rgba(124,58,237,0.15); color: #c084fc; margin-bottom: 1rem;">NinjaTrader 8</span>
+            <h1 class="section-title" style="margin-bottom: 1rem;">Fanticopy</h1>
+            <p class="section-subtitle" style="text-align: left; margin: 0;">Copia lo que operas en una cuenta de NinjaTrader 8 hacia tus demás cuentas, con límites de riesgo por cuenta.</p>
+        </div>
+
+        <!-- Aviso obligatorio de la guía CF-FOR-2026-0056 («Antes de empezar»). No quitar. -->
+        <div class="pm-aviso" style="padding: 1.25rem 1.5rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border: 1px solid rgba(245,158,11,0.35); background: rgba(245,158,11,0.06); color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">
+            <strong style="color: #F59E0B; display: block; margin-bottom: 0.35rem;">Antes de empezar</strong>
+            Cada firma de fondeo tiene sus propias reglas sobre copiar operaciones y automatizar. Apex, por ejemplo, prohíbe la automatización y copiar operaciones con otros traders. Revisa las reglas de tu firma antes de conectar cuentas. Fanticopy es una herramienta de ejecución: no es asesoramiento ni promete resultados.
+        </div>
+
+        <div style="border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 2rem; box-shadow: var(--shadow-glow); border: 1px solid var(--border-subtle);">
+            <div style="background: var(--bg-secondary); padding: 0.5rem; text-align: center; color: #c084fc; font-weight: 600;">Pantalla principal · datos de cuenta ocultos</div>
+            <img src="assets/screenshots/fanticopy_principal.png" class="zoomable-image" alt="Fanticopy — pantalla principal con grupos, cuenta líder y seguidoras" style="width: 100%; display: block;">
+        </div>
+
+        <div class="pm-cristal" style="background: var(--bg-secondary); padding: 2rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border: 1px solid var(--border-subtle);">
+            <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-primary);">Qué hace</h3>
+            <p style="color: var(--text-secondary); margin: 0;">Tú operas en una cuenta, la <strong style="color: var(--text-primary);">líder</strong>. Fanticopy repite cada movimiento en las cuentas que elijas, las <strong style="color: var(--text-primary);">seguidoras</strong>. Un grupo es un líder con sus seguidoras. Todo ocurre dentro de tu NinjaTrader, en tu equipo.</p>
+        </div>
+
+        <div class="pm-cristal" style="background: var(--bg-secondary); padding: 2rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border: 1px solid var(--border-subtle);">
+            <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-primary);">Tamaño por cuenta</h3>
+            <ul style="list-style: none; padding: 0; display: grid; gap: 1rem; color: var(--text-secondary);">
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Mismo lotaje:</strong> abre exactamente lo mismo que el líder.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Multiplicador:</strong> multiplica el tamaño del líder y nunca baja de 1 contrato.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Lotaje fijo:</strong> abre siempre la misma cantidad.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Tope de contratos por cuenta:</strong> el máximo que esa cuenta puede tener abierto, aunque el líder abra más.</li>
+            </ul>
+        </div>
+
+        <div class="pm-cristal" style="background: var(--bg-secondary); padding: 2rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border: 1px solid var(--border-subtle);">
+            <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-primary);">Límites de riesgo por cuenta</h3>
+            <ul style="list-style: none; padding: 0; display: grid; gap: 1rem; color: var(--text-secondary);">
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Pérdida máxima y meta del día</strong> en dólares: al tocarlas, cierra la posición, cancela las órdenes y bloquea la cuenta.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Candado:</strong> una cuenta bloqueada no ejecuta nada y solo se desbloquea a mano.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Stop de protección:</strong> opcional, deja un stop real en el bróker por si NinjaTrader se cierra con una posición abierta.</li>
+            </ul>
+        </div>
+
+        <div style="border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 2rem; box-shadow: var(--shadow-glow); border: 1px solid var(--border-subtle);">
+            <div style="background: var(--bg-secondary); padding: 0.5rem; text-align: center; color: #c084fc; font-weight: 600;">Barra superior</div>
+            <img src="assets/screenshots/fanticopy_barra.png" class="zoomable-image" alt="Fanticopy — barra superior con modo prueba, salida exacta y anti-cobertura" style="width: 100%; display: block;">
+        </div>
+
+        <div class="pm-cristal" style="background: var(--bg-secondary); padding: 2rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border: 1px solid var(--border-subtle);">
+            <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-primary);">Controles de la barra superior</h3>
+            <ul style="list-style: none; padding: 0; display: grid; gap: 1rem; color: var(--text-secondary);">
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Modo prueba:</strong> calcula y registra todo sin enviar ninguna orden. Arranca activado la primera vez.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Salida exacta:</strong> coloca la meta y la pérdida máxima como órdenes reales en el bróker, al precio exacto de esa cifra.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Anti-cobertura:</strong> cancela las órdenes sueltas cuando una cuenta queda plana, para que no abran una posición contraria.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Avisos por Telegram</strong> en el móvil.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Diario</strong> de operaciones por grupo, con resultado.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Tarjeta PnL:</strong> la imagen del resultado del día, con los números de cuenta ocultos.</li>
+            </ul>
+        </div>
+
+        <div class="pm-cristal" style="background: var(--bg-secondary); padding: 2rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border: 1px solid var(--border-subtle);">
+            <h3 style="font-size: 1.25rem; margin-bottom: 1rem; color: var(--text-primary);">Requisitos y límites</h3>
+            <ul style="list-style: none; padding: 0; display: grid; gap: 0.75rem; color: var(--text-muted); font-size: 0.9rem;">
+                <li>· NinjaTrader 8. Fanticopy solo copia mientras NinjaTrader está abierto y conectado.</li>
+                <li>· Licencia por equipo: se activa con el Machine ID de tu ordenador. Si cambias de equipo, se activa el nuevo.</li>
+                <li>· La pérdida máxima y la meta protegen a las seguidoras. La líder se protege con el stop de tu estrategia o de tu plantilla ATM.</li>
+                <li>· Una entrada a límite puede llenarse en una cuenta y no en otra; entonces Fanticopy iguala a mercado y el precio no será el mismo.</li>
+                <li>· Al reiniciar NinjaTrader, todos los grupos arrancan detenidos: no sale ninguna orden hasta que pulses Iniciar.</li>
+            </ul>
+        </div>
+
+        <!-- PRECIO_PENDIENTE: el fundador aún no ha dado el precio ni el enlace de Whop de Fanticopy.
+             Cuando lleguen: poner el precio en el h3 y cambiar el href del botón por el enlace del producto. No inventar cifra. -->
+        <div class="pm-cristal PRECIO_PENDIENTE" data-pendiente="PRECIO_PENDIENTE" style="background: linear-gradient(145deg, rgba(124,58,237,0.1), rgba(10,14,26,0)); padding: 2rem; border-radius: var(--radius-lg); text-align: center; border: 1px solid var(--accent-violet);">
+            <h3 style="font-size: 2rem; margin-bottom: 0.5rem; color: var(--text-primary);">Disponible en Whop</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Licencia por equipo. Se activa desde el chat de Whop.</p>
+            <a href="https://whop.com/aaal/" class="btn btn-primary" style="padding: 1rem 3rem; font-size: 1.1rem;" target="_blank">Ver Fanticopy en Whop</a>
+            <div style="margin-top: 1rem;"><a href="index.html#pricing" style="color: var(--text-accent); font-size: 0.9rem;">Ver todos los planes →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="lightbox.js"></script>
+  <script src="premium.js" defer></script>
+</body>
+</html>
