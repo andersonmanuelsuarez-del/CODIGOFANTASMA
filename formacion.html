@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formación Básica — Código Fantasma</title>
+  <meta name="description" content="Formación Básica de Código Fantasma: cómo funciona el negocio del fondeo, las reglas que cierran una cuenta y el riesgo en dólares. 49 USD al mes en Whop.">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="elevado.css">
+  <link rel="stylesheet" href="premium.css">
+  <link rel="icon" href="assets/cf_logo.png">
+  <!-- Página de destino para historias de Instagram (aprobada y publicada por el fundador el 08/12/2026).
+       Un solo camino: leer de arriba abajo y, al final, el botón al pago de Whop. -->
+  <style>
+    .fb-wrap { max-width: 760px; margin: 0 auto; }
+    #navbar { background: rgba(10,9,20,0.92); backdrop-filter: blur(10px); }
+    .fb-hero { padding-top: 7.5rem; padding-bottom: 3rem; text-align: left; }
+    .fb-hero h1 { font-size: clamp(2.3rem, 7vw, 4rem); line-height: 1.05; letter-spacing: -0.02em; margin: 1rem 0 1.25rem; }
+    .fb-hero p { color: var(--text-secondary); font-size: 1.1rem; line-height: 1.65; max-width: 600px; }
+    .fb-hero h1 { font-size: clamp(2rem, 6vw, 3.4rem); }
+    .fb-video { margin-top: 2rem; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-glow); background: #0A0914; }
+    .fb-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0A0914; }
+    .fb-video-pie { padding: .7rem 1rem; color: var(--text-muted); font-size: .85rem; }
+    .fb-bajar { display: inline-flex; align-items: center; gap: .5rem; margin-top: 2rem; color: #A78BFA; font-weight: 600; text-decoration: none; }
+    .fb-bajar span { animation: fb-baja 1.8s ease-in-out infinite; }
+    @keyframes fb-baja { 0%,100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+    .fb-bloque { padding: 3.5rem 0; border-top: 1px solid var(--border-subtle); }
+    .fb-bloque h2 { font-size: clamp(1.6rem, 4.5vw, 2.3rem); line-height: 1.15; margin: .75rem 0 1.25rem; }
+    .fb-bloque > p { color: var(--text-secondary); line-height: 1.7; }
+    .fb-dolores { display: grid; gap: 1rem; margin-top: 1.5rem; }
+    .fb-dolor { padding: 1.25rem 1.4rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle); background: rgba(124,58,237,0.05); }
+    .fb-dolor strong { display: block; color: var(--text-primary); margin-bottom: .3rem; font-size: 1.05rem; }
+    .fb-dolor span { color: var(--text-secondary); line-height: 1.6; }
+    .fb-temario { list-style: none; padding: 0; margin: 1.5rem 0 0; counter-reset: fb; display: grid; gap: .1rem; }
+    .fb-temario li { counter-increment: fb; display: grid; grid-template-columns: 2.6rem 1fr; padding: .8rem 0; border-bottom: 1px solid var(--border-subtle); color: var(--text-primary); }
+    .fb-temario li::before { content: counter(fb, decimal-leading-zero); color: #A78BFA; font-family: 'Roboto Condensed', sans-serif; font-weight: 700; }
+    .fb-no { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; gap: .6rem; }
+    .fb-no li { color: var(--text-secondary); padding-left: 1.6rem; position: relative; line-height: 1.6; }
+    .fb-no li::before { content: "—"; position: absolute; left: 0; color: #8B8798; }
+    .fb-cierre { margin: 1rem 0 5rem; padding: 2.5rem 2rem; border-radius: var(--radius-lg); text-align: center; border: 1px solid var(--accent-violet); background: linear-gradient(160deg, rgba(124,58,237,0.16), rgba(10,9,20,0)); }
+    .fb-cierre h2 { margin-top: .5rem; }
+    .fb-precio { font-size: 3.2rem; font-weight: 700; color: var(--text-primary); margin: .5rem 0 0; font-family: 'Roboto Condensed', sans-serif; }
+    .fb-precio small { font-size: 1.1rem; color: var(--text-muted); font-weight: 400; }
+    .fb-cierre .btn { width: 100%; max-width: 380px; justify-content: center; font-size: 1.1rem; padding: 1.05rem 1.5rem; margin-top: 1.5rem; }
+    .fb-letra { color: var(--text-muted); font-size: .85rem; margin-top: 1rem; line-height: 1.6; }
+    .fb-resultados { display: flex; gap: 1rem; overflow-x: auto; padding: 1.25rem 0 .5rem; scroll-snap-type: x mandatory; }
+    .fb-resultados img { height: 340px; width: auto; border-radius: 12px; border: 1px solid var(--border-subtle); scroll-snap-align: start; flex: none; }
+    @media (max-width: 600px) {
+      .fb-hero { padding-top: 6.5rem; }
+      .fb-resultados img { height: 280px; }
+      .fb-cierre { padding: 2rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <img src="assets/cf_logo.png" alt="Código Fantasma">
+        <span>CÓDIGO FANTASMA</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="fb-wrap">
+
+      <!-- 1 · Gancho -->
+      <section class="fb-hero">
+        <div class="section-label">Formación Básica</div>
+        <h1>Aprende el negocio de las cuentas de fondeo. <span class="gradient-text">Y deja de quemarlas en el intento.</span></h1>
+        <p>Desde cero: cómo funciona una empresa de fondeo, cuánto cuesta empezar, qué reglas cierran una cuenta y cómo se llega al primer retiro. En orden y con cifras.</p>
+        <!-- Vídeo: clase M0B «Antes de empezar» de Formación Básica, usada como presentación (aprobada 08/12). -->
+        <div class="fb-video">
+          <video controls playsinline preload="none" poster="assets/videos/antes_de_empezar_portada.jpg">
+            <source src="assets/videos/antes_de_empezar.mp4" type="video/mp4">
+          </video>
+          <div class="fb-video-pie">Antes de empezar: cuánto cuesta, cuánto tarda y qué no es · 4 min</div>
+        </div>
+        <a href="#por-que" class="fb-bajar">Ver qué aprendes <span>↓</span></a>
+      </section>
+
+      <!-- 2 · El dolor -->
+      <section class="fb-bloque" id="por-que">
+        <div class="section-label">Por qué se pierden</div>
+        <h2>Tres reglas que cierran cuentas.</h2>
+        <div class="fb-dolores">
+          <div class="fb-dolor">
+            <strong>La pérdida máxima que se mueve</strong>
+            <span>En muchas firmas el límite sube con tu mejor momento, aunque no hayas cerrado la operación. Si no lo sigues, una ganadora que se devuelve te deja fuera.</span>
+          </div>
+          <div class="fb-dolor">
+            <strong>La regla de consistencia</strong>
+            <span>Un día demasiado bueno también bloquea el retiro. Hay que saber cuánto puede pesar tu mejor día antes de pedir el pago.</span>
+          </div>
+          <div class="fb-dolor">
+            <strong>El tamaño de la posición</strong>
+            <span>Con poco colchón, un contrato de más convierte un día normal en el último. El riesgo se decide en dólares antes de entrar.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 · Qué incluye -->
+      <section class="fb-bloque">
+        <div class="section-label">Qué incluye</div>
+        <h2>Del primer día al primer retiro.</h2>
+        <p>Clases en vídeo y guía en PDF por módulo. Las dudas se resuelven dentro de Whop.</p>
+        <ol class="fb-temario">
+          <li>Bienvenida, ruta y lo que cuesta empezar</li>
+          <li>Primeros pasos: el diccionario del trader</li>
+          <li>El terreno: futuros sin humo</li>
+          <li>Empresas de fondeo: el negocio completo</li>
+          <li>Cómo se mueve el mercado</li>
+          <li>Gestión de riesgo: proteger la cuenta</li>
+          <li>NinjaTrader 8, de cero a operativo</li>
+          <li>Indicadores y contexto</li>
+          <li>VWAP: leer el precio frente al dinero</li>
+          <li>La rutina diaria del operador</li>
+          <li>Del examen al primer retiro</li>
+          <li>Mente, diario y disciplina con evidencia</li>
+          <li>Casos reales: cuentas perdidas y cuentas que cobraron</li>
+          <li>Prueba final: tu evaluación simulada</li>
+        </ol>
+      </section>
+
+      <!-- 4 · Prueba -->
+      <section class="fb-bloque">
+        <div class="section-label">Resultados de nuestros usuarios</div>
+        <h2>Lo que comparte la comunidad.</h2>
+        <div class="fb-resultados">
+          <img src="assets/resultados/alumno_2026-07-24.png" alt="Alumno que pasó la evaluación de 50K, julio de 2026">
+          <img src="assets/certificates/1.jpg" alt="Certificado de fondeo">
+          <img src="assets/certificates/2.jpg" alt="Certificado de fondeo">
+        </div>
+        <p class="fb-letra" style="text-align:left;">Nombres y números de cuenta tapados. Pasar una evaluación no es dinero retirado. Un resultado pasado no asegura el siguiente.</p>
+      </section>
+
+      <!-- 5 · Qué no es -->
+      <section class="fb-bloque">
+        <div class="section-label">Qué no es</div>
+        <h2>Para que entres sabiendo lo que compras.</h2>
+        <ul class="fb-no">
+          <li>No incluye sistemas, automatizaciones ni señales de Código Fantasma.</li>
+          <li>No promete rentabilidad ni que pases la evaluación.</li>
+          <li>No es asesoramiento financiero. Cada firma tiene sus propias reglas y hay que leerlas.</li>
+        </ul>
+      </section>
+
+      <!-- 6 · Cierre: el único botón a Whop -->
+      <section class="fb-cierre" id="entrar">
+        <div class="section-label">Formación Básica</div>
+        <h2>Empieza por las reglas.</h2>
+        <div class="fb-precio">49 USD <small>/ mes</small></div>
+        <a href="https://whop.com/checkout/plan_0C4QExeH4BCCE" class="btn btn-primary" target="_blank" rel="noopener">Entrar en Whop</a>
+        <p class="fb-letra">Pago y acceso en Whop. Cancelas cuando quieras desde tu cuenta de Whop.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="text-align:center; color: var(--text-muted); font-size: .85rem; padding: 2rem 0;">
+      Código Fantasma · <a href="index.html" style="color: var(--text-secondary);">codigofantasma.com</a>
+    </div>
+  </footer>
+</body>
+</html>
