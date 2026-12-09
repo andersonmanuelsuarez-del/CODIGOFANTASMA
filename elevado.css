@@ -614,3 +614,6 @@ img[style*="border-radius"] { border-color: var(--cf-line-2) !important; }
   :root { --container-max: 1480px; }
   html { font-size: 18px; }
 }
+
+/* Marca de pendiente para revisión local (09/12/2026). No se publica con marcas visibles. */
+.cf-pendiente { display: inline-block; padding: 2px 8px; border-radius: 6px; border: 1px dashed #F59E0B; color: #F59E0B; background: rgba(245,158,11,0.08); font-size: 0.8rem; font-weight: 600; line-height: 1.4; }

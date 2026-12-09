@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fanticopy — Código Fantasma</title>
+  <meta name="description" content="Fanticopy: copia lo que operas en una cuenta de NinjaTrader 8 a tus demás cuentas, con límites de riesgo por cuenta. También copia a MT5.">
   <link rel="stylesheet" href="index.css">
   <link rel="stylesheet" href="elevado.css">
   <link rel="stylesheet" href="premium.css">
@@ -33,7 +34,7 @@
         <!-- Aviso obligatorio de la guía CF-FOR-2026-0056 («Antes de empezar»). No quitar. -->
         <div class="pm-aviso" style="padding: 1.25rem 1.5rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border: 1px solid rgba(245,158,11,0.35); background: rgba(245,158,11,0.06); color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">
             <strong style="color: #F59E0B; display: block; margin-bottom: 0.35rem;">Antes de empezar</strong>
-            Cada firma de fondeo tiene sus propias reglas sobre copiar operaciones y automatizar. Apex, por ejemplo, prohíbe la automatización y copiar operaciones con otros traders. Revisa las reglas de tu firma antes de conectar cuentas. Fanticopy es una herramienta de ejecución: no es asesoramiento ni promete resultados.
+            Cada firma de fondeo tiene sus propias reglas sobre copiar operaciones y automatizar. Revisa las reglas de tu firma antes de conectar cuentas. Fanticopy es una herramienta de ejecución: no es asesoramiento ni promete resultados.
         </div>
 
         <div style="border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 2rem; box-shadow: var(--shadow-glow); border: 1px solid var(--border-subtle);">
@@ -83,6 +84,33 @@
         </div>
 
         <div class="pm-cristal" style="background: var(--bg-secondary); padding: 2rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border: 1px solid var(--border-subtle);">
+            <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--text-primary);">Copia también a MT5</h3>
+            <p style="color: var(--text-secondary); margin: 0 0 1.5rem;">Si tienes cuentas en MetaTrader 5, como FTMO, el receptor de Fanticopy copia en MT5 lo que hace tu grupo de NinjaTrader.</p>
+            <div style="border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 1.5rem; box-shadow: var(--shadow-glow); border: 1px solid var(--border-subtle);">
+                <div style="background: var(--bg-primary, #0A0914); padding: 0.5rem; text-align: center; color: #c084fc; font-weight: 600;">NinjaTrader 8 y MT5 en el mismo ordenador · datos de cuenta ocultos</div>
+                <img src="assets/screenshots/fanty_nt8_mt5_en_marcha.png" class="zoomable-image" alt="Fanticopy en NinjaTrader 8 copiando a una cuenta de MT5 con el receptor" style="width: 100%; display: block;">
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-bottom: 1.5rem;">
+                <figure style="margin: 0; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-glow); max-width: 372px; width: 100%;">
+                    <div style="background: var(--bg-primary, #0A0914); padding: 0.5rem; text-align: center; color: #c084fc; font-weight: 600;">Receptor en MT5 · copiando</div>
+                    <img src="assets/screenshots/fanty_mt5_copiando.png" class="zoomable-image" alt="Receptor de Fanticopy en MT5 copiando una operación" width="372" height="354" style="display: block; width: 100%; max-width: 372px; height: auto;">
+                </figure>
+                <figure style="margin: 0; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-glow); max-width: 372px; width: 100%;">
+                    <div style="background: var(--bg-primary, #0A0914); padding: 0.5rem; text-align: center; color: #c084fc; font-weight: 600;">Modo prueba: no envía órdenes</div>
+                    <img src="assets/screenshots/fanty_mt5_modo_prueba.png" class="zoomable-image" alt="Receptor de Fanticopy en MT5 en modo prueba" width="372" height="354" style="display: block; width: 100%; max-width: 372px; height: auto;">
+                </figure>
+            </div>
+            <ul style="list-style: none; padding: 0; display: grid; gap: 1rem; color: var(--text-secondary);">
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Riesgo en tu moneda:</strong> eliges un porcentaje del saldo o una cantidad fija por operación. Los lotes se calculan solos con la distancia del stop del líder, siempre redondeando hacia abajo.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">El mismo stop:</strong> el CFD cotiza a otro precio que el futuro, así que el stop y el objetivo se copian a la misma distancia, no al mismo precio.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Comprueba el símbolo:</strong> si el símbolo de MT5 no corresponde al futuro que se copia, no entra.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Guardián de la cuenta:</strong> cierra todo y deja de operar al llegar a la pérdida diaria o total que tú fijes.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Lo ves en los dos lados:</strong> Fanticopy muestra junto a cada grupo si MT5 está copiando, y el gráfico de MT5 muestra una tarjeta con el estado, el líder, la posición y la señal.</li>
+                <li><span style="color: var(--accent-violet);">✓</span> <strong style="color: var(--text-primary);">Modo prueba:</strong> registra lo que haría sin enviar órdenes.</li>
+            </ul>
+        </div>
+
+        <div class="pm-cristal" style="background: var(--bg-secondary); padding: 2rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border: 1px solid var(--border-subtle);">
             <h3 style="font-size: 1.25rem; margin-bottom: 1rem; color: var(--text-primary);">Requisitos y límites</h3>
             <ul style="list-style: none; padding: 0; display: grid; gap: 0.75rem; color: var(--text-muted); font-size: 0.9rem;">
                 <li>· NinjaTrader 8. Fanticopy solo copia mientras NinjaTrader está abierto y conectado.</li>
@@ -90,6 +118,8 @@
                 <li>· La pérdida máxima y la meta protegen a las seguidoras. La líder se protege con el stop de tu estrategia o de tu plantilla ATM.</li>
                 <li>· Una entrada a límite puede llenarse en una cuenta y no en otra; entonces Fanticopy iguala a mercado y el precio no será el mismo.</li>
                 <li>· Al reiniciar NinjaTrader, todos los grupos arrancan detenidos: no sale ninguna orden hasta que pulses Iniciar.</li>
+                <li>· El receptor de MT5 necesita NinjaTrader y MT5 abiertos en el mismo ordenador.</li>
+                <li>· Revisa también las reglas de tu firma de MT5 sobre copiar operaciones.</li>
             </ul>
         </div>
 
@@ -104,6 +134,24 @@
       </div>
     </div>
   </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span>CÓDIGO FANTASMA</span>
+        </div>
+        <div class="footer-links">
+        </div>
+        <div class="footer-copy">
+          &copy; 2026 Código Fantasma. Todos los derechos reservados.
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Advertencia: El trading conlleva riesgos significativos. Los rendimientos pasados no garantizan resultados futuros. Opera bajo tu propia responsabilidad.</p>
+      </div>
+    </div>
+  </footer>
   <script src="lightbox.js"></script>
   <script src="premium.js" defer></script>
 </body>
